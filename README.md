@@ -1,7 +1,7 @@
 
 # Hi, I'm Joshua 👋
 
-I'm an 18-year-old developer and founder of **Compound Dev**, a Nigerian web agency building real digital products for businesses across Nigeria.
+I'm an 15-year-old developer and founder of **Compound Dev**, a Nigerian web agency building real digital products for businesses across Nigeria.
 
 I don't write code manually — I build using AI-powered tools, prompt engineering, and no-code/low-code platforms. The result is the same: real, working products for real clients.
 
